@@ -4,6 +4,7 @@
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-Init%20only-brightgreen)](#verification)
 [![unsolved-science PR #4860](https://img.shields.io/badge/unsolved--science-PR%20%234860-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4860)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Verify Lean 4](https://github.com/sntntHb/smarandache-p34-rational-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/smarandache-p34-rational-lean4/actions/workflows/verify.yml)
 
 This repository contains a complete, machine-verified resolution of **Unsolved Problem 34, Case (12)** (and a correction to Case 5) from Florentin Smarandache, *"Thirty-Six Unsolved Problems in Number Theory"* (`arXiv:math/0010143`, pp. 30–33; catalog ID `FORM-21610`).
 
